@@ -1,2 +1,5 @@
-*.exe gerenciador senhas.txt *.o
- .vscode/
+*.exe
+gerenciador
+senhas.txt
+*.o
+.vscode/
