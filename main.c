@@ -1,5 +1,5 @@
-#include <stdio.h>
-#include <string.h>
+#include <stdio.h>     // funcoes de entrada e saida 
+#include <string.h>    //funcoes de manipulacao de string 
 
 #define MAX 100
 #define ARQUIVO "senhas.txt"
@@ -12,7 +12,7 @@ struct Credencial{
 
 void exibirMenu(){
     printf("\n====== Gerenciador de Senhas =====\n");
-    printf("[1]- Cadastrar Nova Senha\n [2]- Listar Senhas\n [3]- Deletar Senha\n [0]- Sair\n");
+    printf("[1]- Cadastrar Nova Senha\n[2]- Listar Senhas\n[3]- Deletar Senha\n[0]- Sair\n");
     printf("\nEscolha uma opcao: ");
 }
 
